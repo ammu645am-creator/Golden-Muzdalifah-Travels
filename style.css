@@ -1,0 +1,77 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:bisque;
+}
+header{
+    background: blue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav{
+    background:#333;
+    text-align: center;
+    padding: 12px;
+}
+nav a{
+    color: blanchedalmond;
+    text-decoration: aliceblue;
+    margin:0 15px ;
+    font-weight:bold;
+}
+nav a:hover{
+    color: gold;
+}
+.hero{
+background: url("http: //picsum .photos/ 1200px / 400px;");
+color: black;
+text-align: center;
+padding: 100px 20px;
+}
+.services{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+.card{
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+.gallery{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 30px;
+}
+.gallery img{
+    width: 250px;
+    border-radius: 10px;
+}
+.content{
+    text-align: center;
+    padding: 40px;
+}
+.btn{
+    display: inline-block;
+    padding: 12px 20px;
+    background: gold;
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+footer{
+    background: #0d47a1;
+    color: whitesmoke;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
